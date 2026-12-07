@@ -24,7 +24,7 @@ export function Hero() {
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <a href={waLink("Olá, NVA Tech! Quero solicitar um projeto.")} target="_blank" rel="noopener noreferrer" className={btnPrimary}>Solicitar um projeto <ArrowRight className="h-4 w-4" /></a>
-            <a href="#portfolio" className={btnGhost}>Conhecer nossos trabalhos</a>
+            <a href="#servicos" className={btnGhost}>Conhecer nossos serviços</a>
           </div>
         </div>
         <div className="hidden lg:block">

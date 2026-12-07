@@ -8,7 +8,6 @@ export const NAV = [
   { id: "inicio", label: "Início" },
   { id: "sobre", label: "Sobre nós" },
   { id: "servicos", label: "Serviços" },
-  { id: "portfolio", label: "Portfólio" },
   { id: "contato", label: "Contato" },
 ];
 

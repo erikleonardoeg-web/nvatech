@@ -30,5 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Site
-- Landing content lives in src/components/site; contact data and portfolio list in data.ts (edit PROJECTS to add real work only).
+- Landing content lives in src/components/site; contact data and portfolio section is built but unmounted until real projects exist (PROJECTS in data.ts).
 - Contact form opens WhatsApp with a prefilled message; no database by design.
