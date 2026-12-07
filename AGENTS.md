@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site
+- Landing content lives in src/components/site; contact data and portfolio list in data.ts (edit PROJECTS to add real work only).
+- Contact form opens WhatsApp with a prefilled message; no database by design.
